@@ -681,6 +681,10 @@ html[dir='rtl'] .hero-figure__card {
 }
 
 @media (max-width: 1080px) {
+  .site-header {
+    position: static;
+  }
+
   .site-header__inner {
     flex-wrap: wrap;
     justify-content: center;
